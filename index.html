@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Placas de Preço</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="app">
+  <aside>
+    <h1>Placas de Preço <small id="subtitulo">12 placas por folha A4</small></h1>
+
+    <div class="campo">
+      <label>Placas por folha</label>
+      <div class="seletor" id="porFolha"></div>
+      <p class="dica">Menos placas por folha = placas maiores.</p>
+    </div>
+
+    <form id="form" autocomplete="off">
+      <div class="campo">
+        <label for="nome">Nome do produto</label>
+        <input id="nome" maxlength="40" placeholder="Ex.: Caneca de vidro">
+      </div>
+      <div class="campo">
+        <label for="preco">Preço (R$)</label>
+        <input id="preco" inputmode="decimal" placeholder="Ex.: 18,99">
+      </div>
+
+      <details class="mais" id="mais">
+        <summary>Mais opções <span id="maisResumo"></span></summary>
+        <div class="mais-corpo">
+          <div class="campo">
+            <label for="de">Preço antigo — "De" (opcional)</label>
+            <input id="de" class="pequeno" inputmode="decimal" placeholder="Ex.: 29,99 (sai riscado)">
+            <p class="msg-erro" id="deErro" hidden>O preço antigo precisa ser maior que o preço atual.</p>
+          </div>
+          <div class="campo">
+            <label for="selo">Etiqueta de destaque</label>
+            <input id="selo" class="pequeno" maxlength="30" placeholder="Escolha abaixo ou digite">
+            <div class="chips" id="chipsSelo"></div>
+          </div>
+          <div class="campo">
+            <label for="unid">Unidade</label>
+            <input id="unid" class="pequeno" maxlength="12" placeholder="Ex.: /kg">
+            <div class="chips" id="chipsUnid"></div>
+          </div>
+          <div class="campo">
+            <label>Cor da borda</label>
+            <div class="cores" id="cores"></div>
+            <p class="dica">A cor escolhida continua marcada para as próximas placas.</p>
+          </div>
+        </div>
+      </details>
+
+      <div class="linha">
+        <button type="submit" class="primario grande" id="btnSalvar">Adicionar placa</button>
+        <button type="button" id="btnCancelar" hidden>Cancelar</button>
+      </div>
+      <p class="dica">Digite o nome, aperte <b>Enter</b>, digite o preço, aperte <b>Enter</b> de novo.</p>
+    </form>
+
+    <div class="status" id="status"></div>
+
+    <div>
+      <div class="lista-titulo">
+        <h2>Placas</h2>
+      </div>
+      <ol id="lista"></ol>
+    </div>
+
+    <div class="rodape">
+      <button class="primario grande" id="btnImprimir">🖨️ Imprimir</button>
+      <button id="btnLimpar">Nova folha (apagar tudo)</button>
+    </div>
+  </aside>
+
+  <main id="folhas"></main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
