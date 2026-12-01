@@ -1,4 +1,4 @@
-function () {
+(function () {
   const KEY = 'placas-bazar-v1';
   const KEY_LAYOUT = 'placas-bazar-por-folha';
   // quantidade -> [colunas, linhas]
