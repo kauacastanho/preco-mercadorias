@@ -1,11 +1,20 @@
 # Placas de Preço
 
 Programa simples para criar e imprimir placas de preço para as gôndolas do bazar.
-Tudo funciona em um único arquivo: `placas-de-preco.html`.
+
+## Arquivos
+
+| Arquivo      | O que é                              |
+|--------------|--------------------------------------|
+| `index.html` | A página (abra este)                 |
+| `style.css`  | O visual da tela e das placas        |
+| `script.js`  | O funcionamento do programa          |
+
+Os três arquivos precisam ficar juntos na mesma pasta.
 
 ## Como abrir
 
-Dê dois cliques em `placas-de-preco.html`. Ele abre no navegador (Chrome, Edge, Firefox).
+Dê dois cliques em `index.html`. Ele abre no navegador (Chrome, Edge, Firefox).
 Não precisa instalar nada.
 
 ## Como usar
