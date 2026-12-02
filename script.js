@@ -2,7 +2,7 @@
   const KEY = 'placas-bazar-v1';
   const KEY_LAYOUT = 'placas-bazar-por-folha';
   // quantidade -> [colunas, linhas]
-  const LAYOUTS = { 1: [1, 1], 2: [1, 2], 3: [1, 3], 4: [2, 2], 6: [2, 3], 8: [2, 4], 10: [2, 5], 12: [2, 6], 16: [2, 8] };
+  const LAYOUTS = { 1: [1, 1], 2: [1, 2], 3: [1, 3], 4: [2, 2], 6: [2, 3], 8: [2, 4], 10: [2, 5], 12: [2, 6], 16: [2, 8], 24: [3, 8] };
   // área útil da folha A4 (210 x 297 mm menos 5 mm de margem de cada lado)
   const UTIL_L = 200, UTIL_A = 287;
 
@@ -228,8 +228,8 @@
       if (!nome) return;
       const selo = placa.querySelector('.selo'), de = placa.querySelector('.de');
       if (selo) caber(selo, alt * 0.1, 2.5);
-      if (de) caber(de, alt * 0.085, 2.5);
-      caberNome(nome, alt * (selo || de ? 0.14 : 0.17), alt >= 70);
+      if (de) caber(de, alt * 0.13, 2.5);
+      caberNome(nome, alt * (selo || de ? 0.14 : 0.17), true);
       // o preço usa só a altura que sobra depois dos outros textos
       const cs = getComputedStyle(placa);
       const sobraPx = placa.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom)
