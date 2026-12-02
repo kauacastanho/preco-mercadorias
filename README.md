@@ -19,7 +19,7 @@ Não precisa instalar nada.
 
 ## Como usar
 
-1. Escolha quantas **placas por folha** quer (1, 2, 3, 4, 6, 8, 10, 12 ou 16).
+1. Escolha quantas **placas por folha** quer (1, 2, 3, 4, 6, 8, 10, 12, 16 ou 24).
    Menos placas por folha = placas maiores.
 2. Digite o **nome do produto** e aperte **Enter**.
 3. Digite o **preço** (`16,99`, `16.99` ou `16`) e aperte **Enter**.
